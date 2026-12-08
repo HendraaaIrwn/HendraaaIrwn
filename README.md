@@ -1,140 +1,43 @@
-<h1 align="center">Hendra Irawan</h1>
+# Hi, I'm Hendra Irawan
 
-<p align="center">
-  <strong>Full-stack developer · design enthusiast · indie maker</strong><br />
-  <sub>Native apps · developer tools · playful AI products</sub>
-</p>
+I'm a software engineer who ships across the stack: native iOS and macOS apps in **Swift**, backend services in **Go** and **Python**, and web frontends in **TypeScript**. I care about the full path from a product idea to something people actually use, and I like getting the small interaction details right.
 
-<p align="center">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&amp;logo=swift&amp;logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" />
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white" />
-  <img alt="Product Design" src="https://img.shields.io/badge/Product_Design-FF4ECD?style=for-the-badge" />
-  <img alt="AI Builder" src="https://img.shields.io/badge/AI_Builder-7C3AED?style=for-the-badge" />
-</p>
+[GitHub](https://github.com/HendraaaIrwn) · [Repositories](https://github.com/HendraaaIrwn?tab=repositories) · [WakaTime](https://wakatime.com/@neuhendra)
 
-## `hendra@github:~$ whoami`
+Right now I'm focused on production product work, Apple platforms, and AI features that solve a real problem instead of being a demo.
 
-I’m **Hendra Irawan**, a developer who enjoys building thoughtful software from the first product idea to the experience people use every day.
+## What I've shipped
 
-I work across native macOS apps, web projects, and small developer tools—with a particular interest in useful AI, expressive interaction, and polished product details.
+- **Pawang AI, KANA Consultant**: 12+ merged pull requests to a production learning platform and its admin panel, including Google sign-in fixes for embedded browsers, onboarding that collects learner background, a sandbox checkout and promo flow, a learner certificate library, and a media library for course uploads.
+- **Open source, [Aven](https://github.com/anvia-hq/aven)**: contributing a standalone iOS prototype and a build fix to cloud agents that run on your own machines.
 
-## `hendra@github:~$ dashboard --live`
+## Featured projects
 
-<p align="center">
-  <a href="https://github.com/HendraaaIrwn">
-    <img height="165" alt="Live GitHub statistics for Hendra Irawan" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HendraaaIrwn&amp;theme=2077" />
-  </a>
-  <a href="https://github.com/HendraaaIrwn">
-    <img height="165" alt="Current GitHub contribution streak for Hendra Irawan" src="https://streak-stats.demolab.com?user=HendraaaIrwn&amp;theme=radical&amp;hide_border=true" />
-  </a>
-</p>
+- [**MiniChatSDK**](https://github.com/HendraaaIrwn/MiniChatSDK): a reusable UIKit chat SDK for iOS, distributed through Swift Package Manager.
+- [**Milo**](https://github.com/HendraaaIrwn/Milo): a tiny, local-first macOS coding companion that reacts to your focus and keeps coding metrics on-device. Swift, SwiftUI, AppKit.
+- [**Agentic Workflow Job Interview**](https://github.com/HendraaaIrwn/Agentic-workflow-Job-interview): an AI agent pipeline with five workflows, built on FastAPI, Celery, and Redis.
+- [**Honda Leasing API**](https://github.com/HendraaaIrwn/honda-leasing-api): a Go backend for a vehicle leasing app.
+- [**Lumon**](https://github.com/HendraaaIrwn/Lumon): a geometric color-deduction puzzle game built in Swift.
+- [**Conductor**](https://github.com/HendraaaIrwn/Conductor): an ASCII railway journey for the terminal, with scenes, weather, and reduced-motion support. Go.
 
-<p align="center">
-  <a href="https://github.com/HendraaaIrwn?tab=repositories">
-    <img height="165" alt="Most-used public languages by Hendra Irawan" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HendraaaIrwn&amp;theme=2077" />
-  </a>
-  <a href="https://github.com/HendraaaIrwn">
-    <img height="165" alt="Most productive coding hours for Hendra Irawan" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HendraaaIrwn&amp;theme=2077&amp;utcOffset=7" />
-  </a>
-</p>
+## Stack
 
-<p align="center">
-  <sub>Live GitHub metrics for activity, consistency, and public languages.</sub>
-</p>
+- **Mobile and desktop**: Swift, SwiftUI, UIKit, AppKit, HealthKit, Swift Package Manager
+- **Backend**: Go, Python, FastAPI, Celery, Redis, Alembic, microservices
+- **Web**: TypeScript, Astro
+- **AI**: OpenAI SDK, RAG, agentic workflows
 
-## `hendra@github:~$ cat about.txt`
+<a href="https://git-wrapped.com/2026/HendraaaIrwn"><img src="https://wsrv.nl/?url=git-wrapped.com/api/github/wrapped-card%3Fusername%3DHendraaaIrwn%26theme%3D0&maxage=1d" alt="@HendraaaIrwn's GitHub Wrapped 2026" width="100%" /></a>
 
-```text
-I turn practical ideas into focused, human-centered software.
-
-Current lens: product thinking, clear interfaces, and software that respects
-people’s attention and privacy.
-```
-
-## `hendra@github:~$ cat current-focus.txt`
-
-- Building native experiences with Swift, SwiftUI, and AppKit
-- Exploring AI and retrieval-augmented products with a practical use case
-- Making developer tools and playful command-line experiences
-- Growing as an indie maker with strong product and interaction design instincts
-
-## `hendra@github:~$ ls ~/featured-projects`
-
-[`Milo/`](https://github.com/HendraaaIrwn/Milo)  
-**A tiny, local-first macOS coding companion.** Milo reacts to focus, helps with reminders and todos, and keeps coding metrics on-device.  
-`Swift` · `SwiftUI` · `AppKit` · `Apple Intelligence`
-
-[`Conductor/`](https://github.com/HendraaaIrwn/Conductor)  
-**An ambient railway journey for the terminal.** An original ASCII animation with configurable scenes, weather, color modes, and reduced-motion support.  
-`Go` · `CLI` · `Terminal UI`
-
-[`GameJam2/`](https://github.com/HendraaaIrwn/GameJam2)  
-**An experimental Swift game made for a game jam.** A small exploration of interaction, play, and surprising mechanics.  
-`Swift` · `Game Development`
-
-More public work lives in [my repositories](https://github.com/HendraaaIrwn?tab=repositories).
-
-## `hendra@github:~$ tech --list`
-
-```text
-Native development
-├── Swift
-├── SwiftUI
-└── AppKit
-
-Web development
-├── TypeScript
-└── Astro
-
-Tools and experimentation
-├── Go
-├── Terminal applications
-└── AI / RAG product exploration
-```
-
-## `hendra@github:~$ wakatime --last-7-days --live`
-
-<p align="center">
-  <a href="https://wakatime.com/@neuhendra">
-    <img width="100%" alt="Live WakaTime coding activity for Hendra Irawan over the last seven days" src="./assets/wakatime.svg" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://wakatime.com/@neuhendra">
-    <img alt="Total coding time tracked by WakaTime" src="https://wakatime.com/badge/user/45c718ad-c2fd-444c-a66d-015d95c2c7dd.svg" />
-  </a>
-</p>
-
-## `hendra@github:~$ git graph --contributions --live`
-
-<p align="center">
-  <a href="https://github.com/HendraaaIrwn">
-    <img width="100%" alt="Live contribution graph for Hendra Irawan" src="https://github-readme-activity-graph.vercel.app/graph?username=HendraaaIrwn&amp;bg_color=0d1117&amp;color=00e5ff&amp;line=ff4ecd&amp;point=ffffff&amp;area=true&amp;area_color=7c3aed&amp;hide_border=true&amp;custom_title=Contribution%20Graph" />
-  </a>
-</p>
-
-## `hendra@github:~$ git log --activity --follow`
+<details>
+<summary>Recent activity</summary>
 
 <!--RECENT_ACTIVITY:start-->
-- 📦 Created branch in [HendraaaIrwn/aven](https://github.com/HendraaaIrwn/aven)
-- 🔀 opened a pull request in [anvia-hq/aven](https://github.com/anvia-hq/aven)
-- 🔀 opened a pull request in [anvia-hq/aven](https://github.com/anvia-hq/aven)
-- 🍴 Forked [anvia-hq/aven](https://github.com/anvia-hq/aven)
-- ⬆️ Pushed 1 commit to [HendraaaIrwn/MiniChatSDK](https://github.com/HendraaaIrwn/MiniChatSDK)
-- 📦 Created branch in [HendraaaIrwn/MiniChatSDK](https://github.com/HendraaaIrwn/MiniChatSDK)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-<sub>Last synced 8 Dec 2026, 09:16 · Asia/Jakarta</sub>
 <!--RECENT_ACTIVITY:last_update_end-->
 
-## `hendra@github:~$ contact`
+</details>
 
-- GitHub: [@HendraaaIrwn](https://github.com/HendraaaIrwn)
-- Collaboration: open an issue or discussion in the repository you’d like to talk about
-
-<!-- Add a verified personal website, LinkedIn URL, or email link here when available. -->
-
-## `hendra@github:~$ _`
+Open to junior and mid-level software engineering roles: iOS, backend, or full-stack. Reach me through [GitHub](https://github.com/HendraaaIrwn).
