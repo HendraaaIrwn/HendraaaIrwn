@@ -20,7 +20,11 @@ Right now I'm focused on production product work, Apple platforms, and AI featur
 - [**Lumon**](https://github.com/HendraaaIrwn/Lumon): a geometric color-deduction puzzle game built in Swift.
 - [**Conductor**](https://github.com/HendraaaIrwn/Conductor): an ASCII railway journey for the terminal, with scenes, weather, and reduced-motion support. Go.
 
-## Stack
+## Technologies I use
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=swift,go,py,fastapi,ts,js,html,css,astro,redis,git,github,githubactions,figma,vscode,md&perline=8" alt="Swift, Go, Python, FastAPI, TypeScript, JavaScript, HTML, CSS, Astro, Redis, Git, GitHub, GitHub Actions, Figma, VS Code, Markdown" /></a>
+</p>
 
 - **Mobile and desktop**: Swift, SwiftUI, UIKit, AppKit, HealthKit, Swift Package Manager
 - **Backend**: Go, Python, FastAPI, Celery, Redis, Alembic, microservices
