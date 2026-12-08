@@ -2,7 +2,7 @@
 
 I'm a software engineer who ships across the stack: native iOS and macOS apps in **Swift**, backend services in **Go** and **Python**, and web frontends in **TypeScript**. I care about the full path from a product idea to something people actually use, and I like getting the small interaction details right.
 
-[GitHub](https://github.com/HendraaaIrwn) · [Repositories](https://github.com/HendraaaIrwn?tab=repositories) · [WakaTime](https://wakatime.com/@neuhendra)
+[LinkedIn](https://www.linkedin.com/in/hendraairawan) · [GitHub](https://github.com/HendraaaIrwn) · [Repositories](https://github.com/HendraaaIrwn?tab=repositories) · [WakaTime](https://wakatime.com/@neuhendra)
 
 Right now I'm focused on production product work, Apple platforms, and AI features that solve a real problem instead of being a demo.
 
@@ -47,4 +47,4 @@ Right now I'm focused on production product work, Apple platforms, and AI featur
 
 </details>
 
-Open to junior and mid-level software engineering roles: iOS, backend, or full-stack. Reach me through [GitHub](https://github.com/HendraaaIrwn).
+Open to junior and mid-level software engineering roles: iOS, backend, or full-stack. Reach me on [LinkedIn](https://www.linkedin.com/in/hendraairawan) or [GitHub](https://github.com/HendraaaIrwn).
