@@ -37,16 +37,16 @@ Right now I'm focused on production product work, Apple platforms, and AI featur
 <summary>Recent activity</summary>
 
 <!--RECENT_ACTIVITY:start-->
+- 🚀 Published [3.0.0-beta.2](https://github.com/HendraaaIrwn/imi-dolphin-livechat-ios-binary/releases/tag/3.0.0-beta.2) in [HendraaaIrwn/imi-dolphin-livechat-ios-binary](https://github.com/HendraaaIrwn/imi-dolphin-livechat-ios-binary)
+- 🚀 Published [3.0.0-beta.1](https://github.com/HendraaaIrwn/imi-dolphin-livechat-ios-binary/releases/tag/3.0.0-beta.1) in [HendraaaIrwn/imi-dolphin-livechat-ios-binary](https://github.com/HendraaaIrwn/imi-dolphin-livechat-ios-binary)
 - ⬆️ Pushed 1 commit to [HendraaaIrwn/SwiftStomp](https://github.com/HendraaaIrwn/SwiftStomp)
 - 📦 Created branch in [HendraaaIrwn/SwiftStomp](https://github.com/HendraaaIrwn/SwiftStomp)
 - ⭐ Starred [iliyami/MacSai](https://github.com/iliyami/MacSai)
 - 🔀 opened a pull request in [Romixery/SwiftStomp](https://github.com/Romixery/SwiftStomp)
-- 🍴 Forked [Romixery/SwiftStomp](https://github.com/Romixery/SwiftStomp)
-- ⬆️ Pushed 1 commit to [HendraaaIrwn/HendraaaIrwn](https://github.com/HendraaaIrwn/HendraaaIrwn)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-<sub>Last synced 17 Dec 2026, 13:05 · Asia/Jakarta</sub>
+<sub>Last synced 17 Dec 2026, 20:25 · Asia/Jakarta</sub>
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
